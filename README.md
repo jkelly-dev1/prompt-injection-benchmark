@@ -577,6 +577,11 @@ Sibling projects, which it is designed to sit beside:
 - [airgapped-ai-bundle](https://github.com/jkelly-dev1/airgapped-ai-bundle)
 - [parser-eval](https://github.com/jkelly-dev1/parser-eval)
 
+[ai-trust-lab](https://github.com/jkelly-dev1/ai-trust-lab)
+runs this corpus and these defenses as one layer of a chain of containers, with
+a page to attack: it shows which layer stops each payload, where this repo
+measures each defense alone.
+
 ## License
 
 MIT
